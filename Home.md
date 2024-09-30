@@ -28,7 +28,7 @@ rkdeveloptool wl 0x6000 ../../fs.img
 ```shell
 rkdeveloptool wl 0x100000 zephyr.img
 rkdeveloptool rd
-``
+```
 7. in the uboot console,
 ```shell
 mmc read \$pxefile_addr_r 0x100000 0x11b
