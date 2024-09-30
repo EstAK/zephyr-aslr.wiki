@@ -31,7 +31,7 @@ rkdeveloptool rd
 ```
 7. in the uboot console,
 ```shell
-mmc read \$pxefile_addr_r 0x100000 0x11b
+mmc read $pxefile_addr_r 0x100000 0x11b
 bootm start pxefile_addr_r
 bootm loados
 bootm go
