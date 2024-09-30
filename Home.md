@@ -8,6 +8,7 @@ dd if=/dev/zero of=fs.img bs=1 count=524288
 mkfs.ext4 fs.img
 ```
 > the size depends on the size of the extracted `dtb.img` that was extracted + some padding -> 512 KiB should be enough
+
 then, put the `dtb.img` at the root of the fs
 ## burn a zephyr image on the board
 1. download [rkdeveloptool](https://github.com/rockchip-linux/rkdeveloptool.git) I will assume from here that it was **added to path**
