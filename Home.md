@@ -31,6 +31,7 @@ rkdeveloptool wl 0x100000 zephyr.img
 rkdeveloptool rd
 ```
 `Ox100000` was arbitrarily chosen, if you change it be sure to change all of its occurrences from here onwards
+
 7. in the uboot console,
 ```shell
 mmc read $pxefile_addr_r 0x100000 0x11b
